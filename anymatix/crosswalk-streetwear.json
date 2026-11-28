@@ -1,19 +1,31 @@
 {
   "elements": {
-    "f777f658-aeed-43cf-ab10-f257d5afcee6": {
+    "c715a9ac-db08-459f-9b51-7e2b4873e7f3": {
+      "name": "Prompt",
+      "label": "basic",
+      "description": "What to make. Put the exact words to write in quotes, and say where they go.",
+      "expression": {
+        "value": {
+          "immediate": "A fashion photograph of a young man model in an oversized beige hoodie, cargo trousers and white sneakers, crouching on a city crosswalk, bright overcast daylight, urban editorial.",
+          "type": "text"
+        }
+      },
+      "folded": true
+    },
+    "ef2a7bab-36be-49e3-b50c-03309fa5518a": {
       "name": "Resolution",
       "label": "config",
-      "description": "Choose output size preset.",
+      "description": "Size and shape of the image. The model is native at 1 megapixel.",
       "tags": [
         "view:toolbar"
       ],
       "expression": {
-        "method": "Resolution2D",
+        "method": "Resolution2D_QwenImage",
         "args": {
           "preset": {
             "value": {
               "immediate": "manual",
-              "type": "start_resolution_preset"
+              "type": "qwen_image_resolution_preset"
             }
           },
           "width": {
@@ -32,289 +44,46 @@
       },
       "folded": true
     },
-    "6db32df5-c231-4d3e-bd90-304a85a3b6d0": {
-      "name": "CLIP URL",
-      "label": "advanced",
-      "description": "Text encoder download URL.",
-      "tags": [
-        "name:qwen_3_4b",
-        "base:z-image"
-      ],
+    "37a73aac-d281-4200-a55a-6b798d001c8e": {
+      "name": "Negative Prompt",
+      "label": "config",
+      "description": "What to keep out of the image. Takes effect only with Guidance above 1.",
       "expression": {
         "value": {
-          "immediate": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/08d04455279082882deaabc8d0d09fc914c071e1/split_files/text_encoders/qwen_3_4b.safetensors",
-          "type": "url/text_encoders"
-        }
-      },
-      "folded": true
-    },
-    "d89284b7-099d-4501-908f-67ba3c8460c3": {
-      "name": "Fetch CLIP",
-      "label": "advanced",
-      "description": "Download the text encoder.",
-      "expression": {
-        "method": "AnymatixFetcher",
-        "args": {
-          "url": "6db32df5-c231-4d3e-bd90-304a85a3b6d0"
-        }
-      },
-      "folded": true
-    },
-    "8a11ccea-5a7b-427d-bc22-6f59036df22a": {
-      "name": "Load CLIP",
-      "label": "advanced",
-      "description": "Load the text encoder.",
-      "expression": {
-        "method": "AnymatixCLIPLoader",
-        "args": {
-          "clip_name": "d89284b7-099d-4501-908f-67ba3c8460c3"
-        }
-      },
-      "folded": true
-    },
-    "2934b0f7-5ff3-4240-854e-5294353fc764": {
-      "name": "VAE URL",
-      "label": "advanced",
-      "description": "VAE download URL.",
-      "tags": [
-        "name:ae",
-        "base:z-image"
-      ],
-      "expression": {
-        "value": {
-          "immediate": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/08d04455279082882deaabc8d0d09fc914c071e1/split_files/vae/ae.safetensors",
-          "type": "url/vae"
-        }
-      },
-      "folded": true
-    },
-    "1d7250e6-db44-4779-89a6-8362594ac429": {
-      "name": "Fetch VAE",
-      "label": "advanced",
-      "description": "Download the VAE.",
-      "expression": {
-        "method": "AnymatixFetcher",
-        "args": {
-          "url": "2934b0f7-5ff3-4240-854e-5294353fc764"
-        }
-      },
-      "folded": true
-    },
-    "c9c0c3f5-ead1-4da8-aa19-0ed8fb6bf3b5": {
-      "name": "Load VAE",
-      "label": "advanced",
-      "description": "Load the VAE.",
-      "expression": {
-        "method": "AnymatixVAELoader",
-        "args": {
-          "vae_name": "1d7250e6-db44-4779-89a6-8362594ac429"
-        }
-      },
-      "folded": true
-    },
-    "e9dd1203-d8c0-4bd0-8f9d-79e6194e8df5": {
-      "name": "Prompt",
-      "label": "basic",
-      "description": "Describe the image to create.",
-      "expression": {
-        "value": {
-          "immediate": "A young man model in streetwear, an oversized beige hoodie, cargo trousers and white sneakers, crouching on a city crosswalk, bright overcast daylight, urban fashion editorial, 35mm.",
+          "immediate": "",
           "type": "text"
         }
       },
       "folded": true
     },
-    "51cdfaef-5b4e-4446-a0de-8dfde21b5d54": {
-      "name": "Trigger Words",
-      "label": "advanced",
-      "description": "The words the LoRA adds to the prompt: Replace trigger words when it holds any, else the model's own.",
-      "expression": {
-        "method": "LoraTriggerWords",
-        "args": {
-          "lora": "8993f0de-c40a-4bae-b1ab-ab3b47a18d29",
-          "replace": "27156198-c4e4-4a71-be2b-0c6e9b601be8"
-        }
-      },
-      "folded": true
-    },
-    "ad18618a-9f74-4b1c-a9c5-b4d61f2c1f28": {
-      "name": "Prompt with Trigger Words",
-      "label": "advanced",
-      "description": "The trigger words, then the prompt. The prompt itself is never rewritten.",
-      "expression": {
-        "method": "TextJoin",
-        "args": {
-          "first": "51cdfaef-5b4e-4446-a0de-8dfde21b5d54",
-          "second": "e9dd1203-d8c0-4bd0-8f9d-79e6194e8df5"
-        }
-      },
-      "folded": true
-    },
-    "0e617840-b20f-4627-8bab-f284859490b4": {
-      "name": "Selected Prompt",
-      "label": "advanced",
-      "description": "The prompt, with the LoRA's trigger words or not.",
-      "expression": {
-        "method": "Selector",
-        "args": {
-          "switch": "9bf7bccb-37cf-4350-8614-62d690bf9681",
-          "on_false": "e9dd1203-d8c0-4bd0-8f9d-79e6194e8df5",
-          "on_true": "ad18618a-9f74-4b1c-a9c5-b4d61f2c1f28"
-        }
-      },
-      "folded": true
-    },
-    "1b3382c3-1800-4bca-a230-d7aecc6d2021": {
-      "name": "Encode Prompt",
-      "label": "advanced",
-      "description": "Encode the prompt for sampling.",
-      "expression": {
-        "method": "CLIPTextEncode",
-        "args": {
-          "text": "0e617840-b20f-4627-8bab-f284859490b4",
-          "clip": "8a11ccea-5a7b-427d-bc22-6f59036df22a"
-        }
-      },
-      "folded": true
-    },
-    "64b64eda-ee1b-4905-b4ab-1f66aea87b45": {
-      "name": "Conditioning Zero Out",
-      "label": "advanced",
-      "description": "Create empty negative conditioning.",
-      "expression": {
-        "method": "ConditioningZeroOut",
-        "args": {
-          "conditioning": "1b3382c3-1800-4bca-a230-d7aecc6d2021"
-        }
-      },
-      "folded": true
-    },
-    "7e67406f-3275-49f0-8aae-4ce0b36d6f12": {
-      "name": "Model",
-      "label": "config",
-      "description": "The model this card runs on.",
-      "tags": [
-        "base:z-image",
-        "kind:diffusion_model",
-        "name:z_image_turbo_bf16"
-      ],
-      "expression": {
-        "value": {
-          "immediate": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/08d04455279082882deaabc8d0d09fc914c071e1/split_files/diffusion_models/z_image_turbo_bf16.safetensors",
-          "type": "url/diffusion_model"
-        }
-      },
-      "folded": true
-    },
-    "2d00b4b4-8a20-42b4-9d36-dbf5e69ede64": {
-      "name": "Fetch Model",
-      "label": "advanced",
-      "description": "Download the diffusion model.",
-      "expression": {
-        "method": "AnymatixFetcher",
-        "args": {
-          "url": "7e67406f-3275-49f0-8aae-4ce0b36d6f12"
-        }
-      },
-      "folded": true
-    },
-    "381c7ba1-b83d-430f-82d8-f5c8e7480dda": {
-      "name": "Load Model",
-      "label": "advanced",
-      "description": "Load the diffusion model.",
-      "expression": {
-        "method": "AnymatixUNETLoader",
-        "args": {
-          "unet_name": "2d00b4b4-8a20-42b4-9d36-dbf5e69ede64"
-        }
-      },
-      "folded": true
-    },
-    "e72caab9-99e0-47b1-9df0-32bb925f4890": {
-      "name": "Batch Size",
-      "label": "hidden",
-      "description": "Deprecated and hidden. Several images per run share one address, so the card can only show one of them and you cannot choose which. Run again instead — each run gives a new seed.",
-      "expression": {
-        "value": {
-          "immediate": "1",
-          "type": "count"
-        }
-      },
-      "folded": true
-    },
-    "59b6d08e-086a-45aa-a50e-ae9e71546fe1": {
-      "name": "Empty SD3 Latent Image",
-      "label": "advanced",
-      "description": "Create the starting latent image.",
-      "expression": {
-        "method": "EmptySD3LatentImage",
-        "args": {
-          "width": {
-            "id": "f777f658-aeed-43cf-ab10-f257d5afcee6",
-            "slot": "width"
-          },
-          "height": {
-            "id": "f777f658-aeed-43cf-ab10-f257d5afcee6",
-            "slot": "height"
-          },
-          "batch_size": "e72caab9-99e0-47b1-9df0-32bb925f4890"
-        }
-      },
-      "folded": true
-    },
-    "e54c6902-4b37-42ad-ac0d-be062168efb7": {
-      "name": "Shift",
-      "label": "advanced",
-      "description": "Sampling shift for this model.",
-      "expression": {
-        "value": {
-          "immediate": "3",
-          "type": "number"
-        }
-      },
-      "folded": true
-    },
-    "e4b349b1-304d-450f-a3b0-eb17ea2b4a41": {
-      "name": "Apply Model Sampling",
-      "label": "advanced",
-      "description": "Apply model-specific sampling settings.",
-      "expression": {
-        "method": "ModelSamplingAuraFlow",
-        "args": {
-          "model": "33e5cda3-b293-4c97-9ea0-f55d56965fed",
-          "shift": "e54c6902-4b37-42ad-ac0d-be062168efb7"
-        }
-      },
-      "folded": true
-    },
-    "3bf499ff-9863-490c-a524-f2132464dae1": {
+    "3f0a5ce1-aa86-405f-9ee2-16c6b717c57b": {
       "name": "Seed",
       "label": "config",
       "description": "Controls random variation.",
       "expression": {
         "value": {
-          "immediate": "1087179864",
+          "immediate": "733114857276099",
           "type": "seed"
         }
       },
       "folded": true
     },
-    "844a354b-d475-4006-afd3-d4743c98b839": {
+    "df40680b-5a63-40fe-b3eb-2c799f87b138": {
       "name": "Steps",
       "label": "config",
-      "description": "Number of sampling steps.",
+      "description": "Sampling steps. 25 is Comfy's default; the reference pipeline uses 40–50.",
       "expression": {
         "value": {
-          "immediate": "9",
+          "immediate": "25",
           "type": "count"
         }
       },
       "folded": true
     },
-    "bfc15f53-9fce-4112-a412-f9c0064b5d15": {
+    "d5507678-418e-421d-a194-99eb0ab2db66": {
       "name": "Guidance",
-      "label": "advanced",
-      "description": "Prompt guidance strength.",
+      "label": "config",
+      "description": "1 is the official Qwen Image 2.1 setting. Above 1 the Negative Prompt takes effect and each step costs twice.",
       "expression": {
         "value": {
           "immediate": "1",
@@ -323,66 +92,7 @@
       },
       "folded": true
     },
-    "adcaa438-689a-4754-bcb9-b582e284b006": {
-      "name": "Sampler",
-      "label": "advanced",
-      "description": "Sampling algorithm.",
-      "expression": {
-        "value": {
-          "immediate": "res_multistep",
-          "type": "sampler"
-        }
-      },
-      "folded": true
-    },
-    "c0017116-17cf-4ddf-8124-d220ccc6d9af": {
-      "name": "Scheduler",
-      "label": "advanced",
-      "description": "Sampling schedule.",
-      "expression": {
-        "value": {
-          "immediate": "simple",
-          "type": "scheduler"
-        }
-      },
-      "folded": true
-    },
-    "5d309787-ff38-4d86-8b1a-094c7687a81f": {
-      "name": "Sample Latents",
-      "label": "advanced",
-      "description": "Generate the image latents.",
-      "expression": {
-        "method": "KSampler",
-        "args": {
-          "model": "e4b349b1-304d-450f-a3b0-eb17ea2b4a41",
-          "positive": "1b3382c3-1800-4bca-a230-d7aecc6d2021",
-          "negative": "64b64eda-ee1b-4905-b4ab-1f66aea87b45",
-          "latent_image": "59b6d08e-086a-45aa-a50e-ae9e71546fe1",
-          "seed": "3bf499ff-9863-490c-a524-f2132464dae1",
-          "steps": "844a354b-d475-4006-afd3-d4743c98b839",
-          "cfg": "bfc15f53-9fce-4112-a412-f9c0064b5d15",
-          "sampler_name": "adcaa438-689a-4754-bcb9-b582e284b006",
-          "scheduler": "c0017116-17cf-4ddf-8124-d220ccc6d9af",
-          "denoise": "9d6810c4-f7b7-4e59-b127-5773e5115f0c"
-        }
-      },
-      "folded": true
-    },
-    "47919d62-4e06-4414-bed6-f0f2f7ad43ee": {
-      "name": "Image",
-      "label": "basic",
-      "description": "Generated image.",
-      "tags": [],
-      "expression": {
-        "method": "VAEDecode",
-        "args": {
-          "samples": "5d309787-ff38-4d86-8b1a-094c7687a81f",
-          "vae": "c9c0c3f5-ead1-4da8-aa19-0ed8fb6bf3b5"
-        }
-      },
-      "folded": true
-    },
-    "9bf7bccb-37cf-4350-8614-62d690bf9681": {
+    "c747fea0-ae15-4096-adf9-fd1448f8c466": {
       "name": "Use LoRA",
       "label": "config",
       "description": "Apply a LoRA on top of the base model.",
@@ -397,24 +107,24 @@
       },
       "folded": true
     },
-    "8993f0de-c40a-4bae-b1ab-ab3b47a18d29": {
+    "5083f7b1-d662-4efe-94d1-ad0aecd45b78": {
       "name": "LoRA URL",
-      "label": "basic",
-      "description": "LoRA download URL.",
+      "label": "advanced",
+      "description": "LoRA download URL. Only a LoRA trained for Qwen Image 2.1 fits. Visual Novel Backgrounds by MonsieurBaka (Civitai): anime visual-novel scenery. Trigger words: VNsprite, visual novel style, background. Its author suggests Guidance 2–4.",
       "tags": [
         "kind:lora",
-        "base:z-image",
+        "base:qwen-image-2.1",
         "view:toolbar"
       ],
       "expression": {
         "value": {
-          "immediate": "https://civitai.com/api/download/models/2487316?type=Model&format=SafeTensor",
+          "immediate": "https://civitai.com/api/download/models/3350056",
           "type": "url/lora"
         }
       },
       "folded": true
     },
-    "42e0b680-fbc6-420c-abbf-80583049c603": {
+    "cfea4994-517f-4fae-b358-8029c9fdf0d2": {
       "name": "LoRA Strength",
       "label": "config",
       "description": "How strongly the LoRA is applied.",
@@ -426,7 +136,7 @@
       },
       "folded": true
     },
-    "27156198-c4e4-4a71-be2b-0c6e9b601be8": {
+    "18e545f2-2fb7-465a-97c5-73a1adde3ee2": {
       "name": "Replace trigger words",
       "label": "config",
       "description": "Leave empty to use the model's own trigger words.",
@@ -438,54 +148,83 @@
       },
       "folded": true
     },
-    "a31f7d0f-4bf2-44bd-b5e7-44e6a9238ab1": {
-      "name": "Fetch LoRA",
-      "label": "advanced",
-      "description": "Download the LoRA.",
-      "tags": [],
+    "b66a6b01-21f8-45ff-899b-22d55690d902": {
+      "name": "Encoder Resolution",
+      "label": "hidden",
+      "description": "The encoder's size, used only with a picture in Images. Fixed here: this card's size is the Resolution preset.",
+      "tags": [
+        "hidden"
+      ],
       "expression": {
-        "method": "AnymatixFetcher",
-        "args": {
-          "url": "8993f0de-c40a-4bae-b1ab-ab3b47a18d29"
+        "value": {
+          "immediate": "1024",
+          "type": "count"
         }
       },
       "folded": true
     },
-    "d2efdc8a-5eb3-42ab-8fcd-eb004d14aa25": {
-      "name": "Apply LoRA",
-      "label": "advanced",
-      "description": "Apply the LoRA to the model.",
-      "tags": [],
+    "fc0ba519-0a33-40d5-86b9-9e9a933b2948": {
+      "name": "Model",
+      "label": "hidden",
+      "description": "The model this card runs on.",
+      "tags": [
+        "base:qwen-image-2.1",
+        "kind:diffusion_model",
+        "name:qwen_image_2.1_int8_convrot",
+        "variant:edit"
+      ],
       "expression": {
-        "method": "AnymatixLoraLoaderModelOnly",
-        "args": {
-          "model": "381c7ba1-b83d-430f-82d8-f5c8e7480dda",
-          "lora_name": "a31f7d0f-4bf2-44bd-b5e7-44e6a9238ab1",
-          "strength_model": "42e0b680-fbc6-420c-abbf-80583049c603"
+        "value": {
+          "immediate": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/ace0edeb3791a594ddfa36ed5f41a178a394e921/diffusion_models/qwen_image_2.1_int8_convrot.safetensors",
+          "type": "url/diffusion_model"
         }
       },
       "folded": true
     },
-    "33e5cda3-b293-4c97-9ea0-f55d56965fed": {
-      "name": "Selected Model",
-      "label": "advanced",
-      "description": "The model, with the LoRA applied or not.",
-      "tags": [],
+    "40eaa9eb-1536-4994-a43c-ffd28e7500a1": {
+      "name": "CLIP URL",
+      "label": "hidden",
+      "tags": [
+        "name:qwen3vl_8b_int8_convrot",
+        "base:qwen-image-2.1"
+      ],
       "expression": {
-        "method": "Selector",
-        "args": {
-          "switch": "9bf7bccb-37cf-4350-8614-62d690bf9681",
-          "on_false": "381c7ba1-b83d-430f-82d8-f5c8e7480dda",
-          "on_true": "d2efdc8a-5eb3-42ab-8fcd-eb004d14aa25"
+        "value": {
+          "immediate": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/ace0edeb3791a594ddfa36ed5f41a178a394e921/text_encoders/qwen3vl_8b_int8_convrot.safetensors",
+          "type": "url/text_encoders"
         }
       },
       "folded": true
     },
-    "9d6810c4-f7b7-4e59-b127-5773e5115f0c": {
+    "31ebb997-7450-47e5-8fcf-48ebcdc9e757": {
+      "name": "CLIP Type",
+      "label": "hidden",
+      "expression": {
+        "value": {
+          "immediate": "qwen_image",
+          "type": "cliptype"
+        }
+      },
+      "folded": true
+    },
+    "6c8209a8-9b86-4f9f-8ef6-8d99863d0c41": {
+      "name": "VAE URL",
+      "label": "hidden",
+      "tags": [
+        "name:qwen_image_2.1_vae_bf16",
+        "base:qwen-image-2.1"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/ace0edeb3791a594ddfa36ed5f41a178a394e921/vae/qwen_image_2.1_vae_bf16.safetensors",
+          "type": "url/vae"
+        }
+      },
+      "folded": true
+    },
+    "7e710b64-af79-448f-b8a3-5331e05b891f": {
       "name": "Denoise",
-      "label": "advanced",
-      "description": "How strongly to redraw the latent.",
-      "tags": [],
+      "label": "hidden",
       "expression": {
         "value": {
           "immediate": "1",
@@ -494,33 +233,71 @@
       },
       "folded": true
     },
-    "966084fd-7704-43d7-8447-9c85b2ce428f": {
-      "name": "Image",
-      "description": "Generated image.",
+    "533dcb49-9799-4838-a5b4-9595854e0ddb": {
+      "name": "Qwen Image 2.1",
       "tags": [
         "view:output"
       ],
       "expression": {
-        "method": "ViewImage",
+        "method": "#library/engines/qwen-image-2-1@1",
         "args": {
-          "image": "47919d62-4e06-4414-bed6-f0f2f7ad43ee"
+          "prompt": "c715a9ac-db08-459f-9b51-7e2b4873e7f3",
+          "width": {
+            "id": "ef2a7bab-36be-49e3-b50c-03309fa5518a",
+            "slot": "width"
+          },
+          "height": {
+            "id": "ef2a7bab-36be-49e3-b50c-03309fa5518a",
+            "slot": "height"
+          },
+          "negative-prompt": "37a73aac-d281-4200-a55a-6b798d001c8e",
+          "seed": "3f0a5ce1-aa86-405f-9ee2-16c6b717c57b",
+          "steps": "df40680b-5a63-40fe-b3eb-2c799f87b138",
+          "guidance": "d5507678-418e-421d-a194-99eb0ab2db66",
+          "use-lora": "c747fea0-ae15-4096-adf9-fd1448f8c466",
+          "lora-url": "5083f7b1-d662-4efe-94d1-ad0aecd45b78",
+          "lora-strength": "cfea4994-517f-4fae-b358-8029c9fdf0d2",
+          "resolution": "b66a6b01-21f8-45ff-899b-22d55690d902",
+          "replace-trigger-words": "18e545f2-2fb7-465a-97c5-73a1adde3ee2",
+          "model": "fc0ba519-0a33-40d5-86b9-9e9a933b2948",
+          "clip-url": "40eaa9eb-1536-4994-a43c-ffd28e7500a1",
+          "clip-type": "31ebb997-7450-47e5-8fcf-48ebcdc9e757",
+          "vae-url": "6c8209a8-9b86-4f9f-8ef6-8d99863d0c41",
+          "denoise": "7e710b64-af79-448f-b8a3-5331e05b891f"
+        }
+      },
+      "folded": true
+    },
+    "22ff1ea3-cc87-41ed-806e-b6da7ee29196": {
+      "name": "LoRA: Look Development Pack",
+      "label": "hidden",
+      "description": "Carried so the LoRA switch can offer it without opening the Models manager. Look Development Pack by lilylilith (Civitai): turns a picture into a Blender viewport render. Prompt it with \"Turn the image into a clay render.\", \"…a workbench render.\" or \"…a material preview render.\" — put the picture in Images.",
+      "tags": [
+        "hidden",
+        "kind:lora",
+        "base:qwen-image-2.1"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://civitai.com/api/download/models/3345569",
+          "type": "url/lora"
         }
       },
       "folded": true
     }
   },
   "name": "Crosswalk streetwear",
+  "label": "basic",
   "tags": [
+    "speed:2",
     "quality:5",
-    "speed:5",
     "is:simple"
   ],
-  "guide": "# z-image turbo\n\nA modern model that reads plain description. It runs on mid-size machines and is quite fast: the one to reach for in everyday tasks.\n\n**Why this one** — it is the quickest full-quality path in the library: nine\nsteps at Guidance 1, so there is no second pass per step and no negative\nprompt to write. It is the right default for exploring, for iterating on a\ncomposition, and for anything you will run twenty times before you keep one.\n\n**Why not** — being distilled is also its limit. Guidance is pinned at 1, so\nwhen it misreads you there is no adherence dial to turn: your only lever is\nthe wording. There is no negative prompt to suppress something you do not\nwant, and the LoRA ecosystem for z-image is small next to SD 1.5 or SDXL. For legible text inside the picture use **Qwen Image 2.1**; for drawn and anime work\nuse **NetaYume Lumina**.\n\n## How to prompt it\n\nWrite one flowing description, not a list of tags. z-image follows sentences.\n\nPut things in this order and it rarely misreads you:\n\n1. **who or what** — \"a young woman\", \"a glass bottle on wet stone\"\n2. **where** — the setting, in a phrase\n3. **light** — this is the lever that makes an image look expensive\n4. **camera** — \"85mm\", \"shallow depth of field\", \"shot from below\"\n\nSkip the quality words. \"masterpiece, best quality, 8k\" does nothing here;\nthe model is not tag-trained. Describing the light does far more.\n\n## Guidance stays at 1\n\nThis is a turbo model: it is distilled to run without classifier-free\nguidance. Raising Guidance will not sharpen prompt adherence, it will burn\nthe image. Leave it, and change the words instead.\n\n## What to turn first\n\n- **Steps** — 9 is the sweet spot. Below 6 the image falls apart; above 15\n  costs time and gives almost nothing.\n- **Seed** — the rerun button reseeds. When a composition is nearly right,\n  rerun a few times before touching anything else.\n- **Guidance** stays at 1, whatever your instinct says.\n",
-  "subtitle": "All-rounder",
-  "mainTag": "library",
+  "guide": "# Qwen Image 2.1\n\nThe Qwen card to start with, and the one for pictures that carry writing: signs, headlines, small print, a second script, set the way a designer would set them. Runs on mid-size machines.\n\n**Why this one** — reach for it when the picture is mostly words: a poster,\na cover, a label, a menu, a line in a second script. It reads the prompt with\nan 8B Qwen3-VL text encoder and sets each quoted string where you place it.\n\n**Why not** — it has no fast gear: 25 steps every time. It is a large\nfirst download, about 17 GB for its three files (about half of **Qwen 2509**'s),\nand only LoRAs trained for Qwen Image 2.1 fit it, so there are few; for a LoRA\nmade for the older Qwen models, use **Qwen 2509**.\n\n## How to prompt it\n\n- **Quote the exact words**, and say where they go and how big: *On the wall beside the door, a blue-and-white tiled street\n  sign: \"RUA DAS FLORES\".*\n- **One quoted string per piece of text.** Small print gets its own sentence\n  and its own quotes.\n- **Name the script** when it is not Latin — Japanese, Chinese, Greek — and\n  quote it in that script.\n- **Describe the page**, not only the picture: the layout, the paper, the\n  print process.\n\n**Resolution** sets the size and shape: 1 megapixel at 1:1, 3:2, 4:3, 16:9 or\n21:9, or 2048 × 2048.\n\n**Use LoRA** is off by default. The card ships Visual Novel Backgrounds:\nswitch it on and its trigger words, *VNsprite, visual novel style,\nbackground*, go in front of the prompt by themselves. Only a LoRA trained for Qwen Image 2.1 fits.\n\n\nThis card calls the **Qwen Image 2.1 Engine**, which holds the model and the\nsampler; change the engine and this card follows.\n",
+  "subtitle": "Qwen Image 2.1",
   "default": false,
   "collapsed": true,
-  "mtime": 1795849361752,
+  "mtime": 1795855932268,
   "external": true,
-  "sortMtime": 1795849342150
+  "sortMtime": 1795855321438
 }
