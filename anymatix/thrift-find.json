@@ -1,0 +1,246 @@
+{
+  "elements": {
+    "02210436-4c95-4e31-a0c4-23c6bd405f0b": {
+      "name": "Prompt",
+      "label": "basic",
+      "expression": {
+        "value": {
+          "immediate": "An amateur photo of a young woman twirling in a second-hand shop in a vintage floral dress and a denim jacket, racks of clothes around her, warm shop light, candid.",
+          "type": "text"
+        }
+      },
+      "folded": true
+    },
+    "b41c6edf-8ba0-4cd9-add3-cb126e2d80c7": {
+      "name": "Negative Prompt",
+      "label": "config",
+      "expression": {
+        "value": {
+          "immediate": "",
+          "type": "text"
+        }
+      },
+      "folded": true
+    },
+    "4a751369-7cab-4b0e-9979-69b9154df8fd": {
+      "name": "Seed",
+      "label": "config",
+      "expression": {
+        "value": {
+          "immediate": "1014303475",
+          "type": "seed"
+        }
+      },
+      "folded": true
+    },
+    "0956a68f-eca4-4d80-972c-fa6a8d98bb43": {
+      "name": "Fast",
+      "label": "config",
+      "description": "Four steps with the distilled LoRA; off runs the full fifty.",
+      "tags": [
+        "view:toolbar"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "true",
+          "type": "boolean"
+        }
+      },
+      "folded": true
+    },
+    "60cce5cb-fbf5-4b83-be6a-aa1062447c5a": {
+      "name": "Resolution",
+      "label": "config",
+      "tags": [
+        "view:toolbar"
+      ],
+      "expression": {
+        "method": "Resolution2D",
+        "args": {
+          "preset": {
+            "value": {
+              "immediate": "manual",
+              "type": "start_resolution_preset"
+            }
+          },
+          "width": {
+            "value": {
+              "immediate": "832",
+              "type": "resolution"
+            }
+          },
+          "height": {
+            "value": {
+              "immediate": "1216",
+              "type": "resolution"
+            }
+          }
+        }
+      },
+      "folded": true
+    },
+    "87979233-a42e-42d2-bb5f-f1b9920f8003": {
+      "name": "Use LoRA",
+      "label": "config",
+      "tags": [
+        "view:toolbar"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "false",
+          "type": "boolean"
+        }
+      },
+      "folded": true
+    },
+    "c0414480-30c0-40eb-8877-39f187774ce1": {
+      "name": "LoRA URL",
+      "label": "basic",
+      "tags": [
+        "kind:lora",
+        "base:moss-image",
+        "view:toolbar",
+        "name:MOSS-Image-Gouache-LoRA-ComfyUI"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://huggingface.co/axiomofmind/Moss-image-gouache-lora/resolve/63f1d3fa77623c5198714f43f33be30632b9cb44/MOSS-Image-Gouache-LoRA-ComfyUI.safetensors",
+          "type": "url/lora"
+        }
+      },
+      "folded": true
+    },
+    "2694925d-c6e8-44e6-915e-d11a380f3410": {
+      "name": "LoRA Strength",
+      "label": "config",
+      "expression": {
+        "value": {
+          "immediate": "1",
+          "type": "strength"
+        }
+      },
+      "folded": true
+    },
+    "e19a21fd-5bff-4c87-84d4-0695ebc68b7f": {
+      "name": "Replace trigger words",
+      "label": "config",
+      "description": "Leave empty to use the model's own trigger words.",
+      "expression": {
+        "value": {
+          "immediate": "",
+          "type": "text"
+        }
+      },
+      "folded": true
+    },
+    "32b5be43-da19-4e20-9924-1ad7a426edd5": {
+      "name": "Model",
+      "label": "hidden",
+      "tags": [
+        "base:moss-image",
+        "kind:diffusion_model",
+        "name:moss_image_sft_bf16"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://huggingface.co/Comfy-Org/MOSS-Image/resolve/3284a1dbb351e3396d70f39f2a71cbf6ed2ef1bb/diffusion_models/moss_image_sft_bf16.safetensors",
+          "type": "url/diffusion_model"
+        }
+      },
+      "folded": true
+    },
+    "f8fb9ac9-007e-43a2-b1bb-fa02bad2dc19": {
+      "name": "Fast LoRA",
+      "label": "hidden",
+      "tags": [
+        "base:moss-image",
+        "kind:lora",
+        "name:moss_image_sft_4step_v2.0"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://huggingface.co/akhaliq/MOSS-Image-SFT-4-steps/resolve/2ded95c37a029360245926fe72e475e30039bbfb/moss_image_sft_4step_v2.0.safetensors",
+          "type": "url/lora"
+        }
+      },
+      "folded": true
+    },
+    "df38feb1-73a1-4c0c-b7de-983285560b5e": {
+      "name": "Text Encoder",
+      "label": "hidden",
+      "tags": [
+        "kind:text_encoders",
+        "base:moss-image",
+        "name:qwen3.5_9b_int8_convrot"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://huggingface.co/Comfy-Org/MOSS-Image/resolve/3284a1dbb351e3396d70f39f2a71cbf6ed2ef1bb/text_encoders/qwen3.5_9b_int8_convrot.safetensors",
+          "type": "url/text_encoders"
+        }
+      },
+      "folded": true
+    },
+    "208056c6-6e73-4781-9ba7-240e93ea9345": {
+      "name": "VAE",
+      "label": "hidden",
+      "tags": [
+        "kind:vae",
+        "base:moss-image",
+        "name:flux2-vae"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://huggingface.co/Comfy-Org/MOSS-Image/resolve/3284a1dbb351e3396d70f39f2a71cbf6ed2ef1bb/vae/flux2-vae.safetensors",
+          "type": "url/vae"
+        }
+      },
+      "folded": true
+    },
+    "8e9d5666-a595-4316-a805-63169679302e": {
+      "name": "Image",
+      "tags": [
+        "view:output"
+      ],
+      "expression": {
+        "method": "#library/engines/moss-image@1",
+        "args": {
+          "prompt": "02210436-4c95-4e31-a0c4-23c6bd405f0b",
+          "negative-prompt": "b41c6edf-8ba0-4cd9-add3-cb126e2d80c7",
+          "seed": "4a751369-7cab-4b0e-9979-69b9154df8fd",
+          "fast": "0956a68f-eca4-4d80-972c-fa6a8d98bb43",
+          "width": {
+            "id": "60cce5cb-fbf5-4b83-be6a-aa1062447c5a",
+            "slot": "width"
+          },
+          "height": {
+            "id": "60cce5cb-fbf5-4b83-be6a-aa1062447c5a",
+            "slot": "height"
+          },
+          "use-lora": "87979233-a42e-42d2-bb5f-f1b9920f8003",
+          "lora-url": "c0414480-30c0-40eb-8877-39f187774ce1",
+          "lora-strength": "2694925d-c6e8-44e6-915e-d11a380f3410",
+          "replace-trigger-words": "e19a21fd-5bff-4c87-84d4-0695ebc68b7f",
+          "model": "32b5be43-da19-4e20-9924-1ad7a426edd5",
+          "fast-lora": "f8fb9ac9-007e-43a2-b1bb-fa02bad2dc19",
+          "text-encoder": "df38feb1-73a1-4c0c-b7de-983285560b5e",
+          "vae": "208056c6-6e73-4781-9ba7-240e93ea9345"
+        }
+      },
+      "folded": true
+    }
+  },
+  "name": "Thrift find",
+  "tags": [
+    "base:moss-image",
+    "is:simple"
+  ],
+  "guide": "# Moss Image\n\nMake an image from a sentence with MOSS-Image, an open model that is good at legible text\nin the picture. Fast by default: four steps.\n\n**Why this one** — text rendering. Signs, menus, posters and labels come out spelled as\nwritten, which most open models still get wrong.\n\n**Why not** — the first run downloads about 21 GB, and it needs a large graphics card.\n**Fast** off is the model's own 50-step path: slower, and closer to what OpenMOSS publishes.\n\n## How to prompt it\n\nWrite plain sentences: the subject, where it is, the light, and any text in double quotes,\nexactly as it should be spelled. Keep the quoted text short; one or two lines read best.\n\nA worked example: *A hand-painted wooden sign outside a seaside bakery that reads \"MORNING\nBREAD\" in cream letters, a basket of loaves below it, early light, photographic.*\n\n**Use LoRA** is off: the card runs the model alone. Turn it on to add the LoRA in\n**LoRA URL** — it ships a vintage gouache illustration style; pick any MOSS-Image LoRA\ninstead. Its trigger word is `moss_vgouache_style`: put it in **Replace trigger words**.\n\n## Credits\n\nMOSS-Image by the OpenMOSS team (Apache-2.0), loaded from Comfy-Org's ComfyUI repack.\nThe four-step distillation LoRA is akhaliq's MOSS-Image-SFT-4-steps (Apache-2.0); the\nGouache style LoRA is axiomofmind's Moss-image-gouache-lora (Apache-2.0).\nThe text encoder is Qwen3.5-9B by the Qwen team (Apache-2.0); the VAE is FLUX.2's by\nBlack Forest Labs (Apache-2.0).\n",
+  "subtitle": "Phone-photo look, text",
+  "mainTag": "library",
+  "default": false,
+  "collapsed": true,
+  "mtime": 1795853981396,
+  "external": true,
+  "sortMtime": 1795853965620
+}

@@ -83,6 +83,13 @@
       "type": "image"
     }
   ],
+  "anymatix/mirror-selfie-fit.json": [
+    {
+      "item": "c3caca08-576a-48b5-9c34-d2cf26accf58",
+      "hash": "43675dc873a1dbde79d6f81be0761c121148dbbd9bdc1335126fe5d207498c16",
+      "type": "image"
+    }
+  ],
   "anymatix/pastel-tailoring.json": [
     {
       "item": "46ae846c-4349-4ee7-9f14-17a767a4c1aa",
@@ -94,6 +101,27 @@
     {
       "item": "9e876971-3450-412c-9b62-0ff8423ecca9",
       "hash": "4a1f031c6777bfdfd3551bbf0ebd3c6462c0e230ad2604fcddf3dc30fda833d2",
+      "type": "image"
+    }
+  ],
+  "anymatix/silk-slip-and-blazer.json": [
+    {
+      "item": "7b224a3e-0a2e-4d21-ac55-f4b658e0eb26",
+      "hash": "ce589f582577c7f0da82bf71ba3757bdb194e54b49ce7cf6db5ad1a3ebf14e20",
+      "type": "image"
+    }
+  ],
+  "anymatix/thrift-find.json": [
+    {
+      "item": "8e9d5666-a595-4316-a805-63169679302e",
+      "hash": "bd700779a84243eb785447a121076ba9bd10e2bf5c16334d117bd9bda8f5dbcd",
+      "type": "image"
+    }
+  ],
+  "anymatix/trench-in-the-rain.json": [
+    {
+      "item": "efaa20b8-b7b4-408d-969b-2ea57e41fead",
+      "hash": "d2cb4c2d844346ee926fbdcaa8ed66cafb31b12c4488d758db905db4a35976f3",
       "type": "image"
     }
   ],
