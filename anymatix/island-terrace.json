@@ -1,0 +1,303 @@
+{
+  "elements": {
+    "835b34c3-e54b-4f4d-a2a2-e022df64367a": {
+      "name": "Prompt",
+      "label": "basic",
+      "description": "What to make. Put the exact words to write in quotes, and say where they go.",
+      "expression": {
+        "value": {
+          "immediate": "A handsome young man model with dark curly hair in an unbuttoned white linen shirt on a Greek island terrace, white walls and blue sea behind him, warm light, three-quarter length.",
+          "type": "text"
+        }
+      },
+      "folded": true
+    },
+    "be956f7b-b21e-4b0b-8ef0-170940874c82": {
+      "name": "Resolution",
+      "label": "config",
+      "description": "Size and shape of the image. The model is native at 1 megapixel.",
+      "tags": [
+        "view:toolbar"
+      ],
+      "expression": {
+        "method": "Resolution2D_QwenImage",
+        "args": {
+          "preset": {
+            "value": {
+              "immediate": "manual",
+              "type": "qwen_image_resolution_preset"
+            }
+          },
+          "width": {
+            "value": {
+              "immediate": "832",
+              "type": "resolution"
+            }
+          },
+          "height": {
+            "value": {
+              "immediate": "1216",
+              "type": "resolution"
+            }
+          }
+        }
+      },
+      "folded": true
+    },
+    "630aa2b0-4d64-456f-b264-573b18e94b2b": {
+      "name": "Negative Prompt",
+      "label": "config",
+      "description": "What to keep out of the image. Takes effect only with Guidance above 1.",
+      "expression": {
+        "value": {
+          "immediate": "",
+          "type": "text"
+        }
+      },
+      "folded": true
+    },
+    "31cf5541-21e9-4159-ae4b-14bf4cd8d3e0": {
+      "name": "Seed",
+      "label": "config",
+      "description": "Controls random variation.",
+      "expression": {
+        "value": {
+          "immediate": "733114857276099",
+          "type": "seed"
+        }
+      },
+      "folded": true
+    },
+    "59ec67c0-e526-4e06-9f6b-cab31749fa58": {
+      "name": "Steps",
+      "label": "config",
+      "description": "Sampling steps. 25 is Comfy's default; the reference pipeline uses 40–50.",
+      "expression": {
+        "value": {
+          "immediate": "25",
+          "type": "count"
+        }
+      },
+      "folded": true
+    },
+    "7c267cb0-bb2c-4b3b-b109-2fa4eb2a7b5b": {
+      "name": "Guidance",
+      "label": "config",
+      "description": "1 is the official Qwen Image 2.1 setting. Above 1 the Negative Prompt takes effect and each step costs twice.",
+      "expression": {
+        "value": {
+          "immediate": "1",
+          "type": "cfg"
+        }
+      },
+      "folded": true
+    },
+    "95cd44c2-70d5-47b5-9678-955a3e2f4592": {
+      "name": "Use LoRA",
+      "label": "config",
+      "description": "Apply a LoRA on top of the base model.",
+      "tags": [
+        "view:toolbar"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "false",
+          "type": "boolean"
+        }
+      },
+      "folded": true
+    },
+    "2c5ebfed-4f9e-4c8f-81ea-3ae1bbe5f0fd": {
+      "name": "LoRA URL",
+      "label": "advanced",
+      "description": "LoRA download URL. Only a LoRA trained for Qwen Image 2.1 fits. Visual Novel Backgrounds by MonsieurBaka (Civitai): anime visual-novel scenery. Trigger words: VNsprite, visual novel style, background. Its author suggests Guidance 2–4.",
+      "tags": [
+        "kind:lora",
+        "base:qwen-image-2.1",
+        "view:toolbar"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://civitai.com/api/download/models/3350056",
+          "type": "url/lora"
+        }
+      },
+      "folded": true
+    },
+    "27666975-1eb9-46b8-a392-bc4894e88d59": {
+      "name": "LoRA Strength",
+      "label": "config",
+      "description": "How strongly the LoRA is applied.",
+      "expression": {
+        "value": {
+          "immediate": "1",
+          "type": "strength"
+        }
+      },
+      "folded": true
+    },
+    "bf0cdc25-0a33-46a7-9b1e-0731ebfd71ad": {
+      "name": "Replace trigger words",
+      "label": "config",
+      "description": "Leave empty to use the model's own trigger words.",
+      "expression": {
+        "value": {
+          "immediate": "",
+          "type": "text"
+        }
+      },
+      "folded": true
+    },
+    "1bf6563d-dcae-499c-abed-68660253ea66": {
+      "name": "Encoder Resolution",
+      "label": "hidden",
+      "description": "The encoder's size, used only with a picture in Images. Fixed here: this card's size is the Resolution preset.",
+      "tags": [
+        "hidden"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "1024",
+          "type": "count"
+        }
+      },
+      "folded": true
+    },
+    "65f0a36c-3b88-4ff3-bc28-64bbedb74f7e": {
+      "name": "Model",
+      "label": "hidden",
+      "description": "The model this card runs on.",
+      "tags": [
+        "base:qwen-image-2.1",
+        "kind:diffusion_model",
+        "name:qwen_image_2.1_int8_convrot",
+        "variant:edit"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/ace0edeb3791a594ddfa36ed5f41a178a394e921/diffusion_models/qwen_image_2.1_int8_convrot.safetensors",
+          "type": "url/diffusion_model"
+        }
+      },
+      "folded": true
+    },
+    "76c4a3fe-94c2-43d5-9f8c-29a4354bacfb": {
+      "name": "CLIP URL",
+      "label": "hidden",
+      "tags": [
+        "name:qwen3vl_8b_int8_convrot",
+        "base:qwen-image-2.1"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/ace0edeb3791a594ddfa36ed5f41a178a394e921/text_encoders/qwen3vl_8b_int8_convrot.safetensors",
+          "type": "url/text_encoders"
+        }
+      },
+      "folded": true
+    },
+    "bb8139a3-a8a8-4c2b-9c9d-bebef9fbc08a": {
+      "name": "CLIP Type",
+      "label": "hidden",
+      "expression": {
+        "value": {
+          "immediate": "qwen_image",
+          "type": "cliptype"
+        }
+      },
+      "folded": true
+    },
+    "9bba954a-970f-4c60-8f3f-52ca2c04da2f": {
+      "name": "VAE URL",
+      "label": "hidden",
+      "tags": [
+        "name:qwen_image_2.1_vae_bf16",
+        "base:qwen-image-2.1"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/ace0edeb3791a594ddfa36ed5f41a178a394e921/vae/qwen_image_2.1_vae_bf16.safetensors",
+          "type": "url/vae"
+        }
+      },
+      "folded": true
+    },
+    "b84eb6a6-6ac1-4c37-8d6a-47e9652b0c71": {
+      "name": "Denoise",
+      "label": "hidden",
+      "expression": {
+        "value": {
+          "immediate": "1",
+          "type": "strength"
+        }
+      },
+      "folded": true
+    },
+    "3ea9b568-9304-44f4-a11b-c761ea051439": {
+      "name": "Qwen Image 2.1",
+      "tags": [
+        "view:output"
+      ],
+      "expression": {
+        "method": "#library/engines/qwen-image-2-1@1",
+        "args": {
+          "prompt": "835b34c3-e54b-4f4d-a2a2-e022df64367a",
+          "width": {
+            "id": "be956f7b-b21e-4b0b-8ef0-170940874c82",
+            "slot": "width"
+          },
+          "height": {
+            "id": "be956f7b-b21e-4b0b-8ef0-170940874c82",
+            "slot": "height"
+          },
+          "negative-prompt": "630aa2b0-4d64-456f-b264-573b18e94b2b",
+          "seed": "31cf5541-21e9-4159-ae4b-14bf4cd8d3e0",
+          "steps": "59ec67c0-e526-4e06-9f6b-cab31749fa58",
+          "guidance": "7c267cb0-bb2c-4b3b-b109-2fa4eb2a7b5b",
+          "use-lora": "95cd44c2-70d5-47b5-9678-955a3e2f4592",
+          "lora-url": "2c5ebfed-4f9e-4c8f-81ea-3ae1bbe5f0fd",
+          "lora-strength": "27666975-1eb9-46b8-a392-bc4894e88d59",
+          "resolution": "1bf6563d-dcae-499c-abed-68660253ea66",
+          "replace-trigger-words": "bf0cdc25-0a33-46a7-9b1e-0731ebfd71ad",
+          "model": "65f0a36c-3b88-4ff3-bc28-64bbedb74f7e",
+          "clip-url": "76c4a3fe-94c2-43d5-9f8c-29a4354bacfb",
+          "clip-type": "bb8139a3-a8a8-4c2b-9c9d-bebef9fbc08a",
+          "vae-url": "9bba954a-970f-4c60-8f3f-52ca2c04da2f",
+          "denoise": "b84eb6a6-6ac1-4c37-8d6a-47e9652b0c71"
+        }
+      },
+      "folded": true
+    },
+    "6031709a-57b9-4367-a5a2-59b20f7722cb": {
+      "name": "LoRA: Look Development Pack",
+      "label": "hidden",
+      "description": "Carried so the LoRA switch can offer it without opening the Models manager. Look Development Pack by lilylilith (Civitai): turns a picture into a Blender viewport render. Prompt it with \"Turn the image into a clay render.\", \"…a workbench render.\" or \"…a material preview render.\" — put the picture in Images.",
+      "tags": [
+        "hidden",
+        "kind:lora",
+        "base:qwen-image-2.1"
+      ],
+      "expression": {
+        "value": {
+          "immediate": "https://civitai.com/api/download/models/3345569",
+          "type": "url/lora"
+        }
+      },
+      "folded": true
+    }
+  },
+  "name": "Island terrace",
+  "label": "basic",
+  "tags": [
+    "speed:2",
+    "quality:5",
+    "is:simple"
+  ],
+  "guide": "# Qwen Image 2.1\n\nThe Qwen card to start with, and the one for pictures that carry writing: signs, headlines, small print, a second script, set the way a designer would set them. Runs on mid-size machines.\n\n**Why this one** — reach for it when the picture is mostly words: a poster,\na cover, a label, a menu, a line in a second script. It reads the prompt with\nan 8B Qwen3-VL text encoder and sets each quoted string where you place it.\n\n**Why not** — it has no fast gear: 25 steps every time. It is a large\nfirst download, about 17 GB for its three files (about half of **Qwen 2509**'s),\nand only LoRAs trained for Qwen Image 2.1 fit it, so there are few; for a LoRA\nmade for the older Qwen models, use **Qwen 2509**.\n\n## How to prompt it\n\n- **Quote the exact words**, and say where they go and how big: *On the wall beside the door, a blue-and-white tiled street\n  sign: \"RUA DAS FLORES\".*\n- **One quoted string per piece of text.** Small print gets its own sentence\n  and its own quotes.\n- **Name the script** when it is not Latin — Japanese, Chinese, Greek — and\n  quote it in that script.\n- **Describe the page**, not only the picture: the layout, the paper, the\n  print process.\n\n**Resolution** sets the size and shape: 1 megapixel at 1:1, 3:2, 4:3, 16:9 or\n21:9, or 2048 × 2048.\n\n**Use LoRA** is off by default. The card ships Visual Novel Backgrounds:\nswitch it on and its trigger words, *VNsprite, visual novel style,\nbackground*, go in front of the prompt by themselves. Only a LoRA trained for Qwen Image 2.1 fits.\n\n\nThis card calls the **Qwen Image 2.1 Engine**, which holds the model and the\nsampler; change the engine and this card follows.\n",
+  "subtitle": "Qwen Image 2.1",
+  "default": false,
+  "collapsed": true,
+  "mtime": 1795950227617,
+  "external": true,
+  "sortMtime": 1795948988068
+}

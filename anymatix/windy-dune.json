@@ -1,6 +1,6 @@
 {
   "elements": {
-    "b30e6666-777c-4c1d-ae9f-256a751dc0bd": {
+    "79bdb748-3e5c-4321-bd95-a924e2172d62": {
       "name": "Resolution",
       "label": "config",
       "description": "Choose output size preset.",
@@ -30,21 +30,23 @@
           }
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 1
     },
-    "58023f02-8776-47e5-ba2f-b5f6e755333b": {
+    "84618444-8c06-4294-8d6a-9993ac30bc81": {
       "name": "Prompt",
       "label": "basic",
       "description": "Describe the image to create.",
       "expression": {
         "value": {
-          "immediate": "analogstyle full-length photo of a young man model in a cream cable-knit sweater and corduroy trousers sitting on the wooden steps of a lake house, autumn light, shot on 35mm film, slight grain",
+          "immediate": "analogstyle full-length photo of a young woman model in a white cotton crop top and a long linen skirt on a windy dune, bare midriff, shot on 35mm film, slight grain",
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 2
     },
-    "7c97dbda-7da1-4566-a62b-615924e3e105": {
+    "cb31800c-9fe6-4f1e-a96b-507873ce1e4d": {
       "name": "Seed",
       "label": "config",
       "description": "Controls random variation.",
@@ -54,9 +56,10 @@
           "type": "seed"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 3
     },
-    "5fb3b1d9-4c33-43f3-bbf9-dff5a70d0fc0": {
+    "e2c163b1-8666-4468-976e-df031fa6f9ce": {
       "name": "Steps",
       "label": "config",
       "description": "Number of sampling steps.",
@@ -66,9 +69,10 @@
           "type": "count"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 4
     },
-    "2706b7de-873d-4e57-bf23-191fa0f3b491": {
+    "c5f0ea64-24f1-432e-a9f0-0aa6acb6341e": {
       "name": "Model",
       "label": "config",
       "description": "The model this card runs on.",
@@ -82,9 +86,10 @@
           "type": "url/checkpoint"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 5
     },
-    "a7b234fe-f88b-43c3-b4cc-761aa885bd33": {
+    "ca8a5064-1eaa-4fd9-9cd0-15b4fb8ebcdc": {
       "name": "Sampler",
       "label": "advanced",
       "description": "Sampling algorithm.",
@@ -94,9 +99,10 @@
           "type": "sampler"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 6
     },
-    "0d517a78-9119-445e-8cbd-90e8d3cadf50": {
+    "337cd72f-218a-4094-9911-9023feeb3b43": {
       "name": "Scheduler",
       "label": "advanced",
       "description": "Sampling schedule.",
@@ -106,9 +112,10 @@
           "type": "scheduler"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 7
     },
-    "6dea7402-1579-4b49-9e2b-9ad5efbf6695": {
+    "6d46a2e2-dea3-46b9-a7eb-dfc5f05777ec": {
       "name": "Guidance",
       "label": "advanced",
       "description": "Flux prompt guidance strength.",
@@ -118,9 +125,10 @@
           "type": "cfg"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 8
     },
-    "d65e9797-0a0a-4ffd-a06b-f7aede126974": {
+    "a9100dd4-0bb6-46d7-86f2-b85e2ba1d4cf": {
       "name": "Batch Size",
       "label": "hidden",
       "description": "Deprecated and hidden. Several images per run share one address, so the card can only show one of them and you cannot choose which. Run again instead — each run gives a new seed.",
@@ -130,9 +138,10 @@
           "type": "count"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 9
     },
-    "d61c5021-5db2-4714-8652-716b114bc5be": {
+    "c9a6b614-ede0-4f3a-b8b8-a70145a544ca": {
       "name": "Guidance",
       "label": "advanced",
       "description": "Sampler guidance strength.",
@@ -142,9 +151,10 @@
           "type": "cfg"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 10
     },
-    "6b56b7bd-1848-4027-b12a-b53557d3b559": {
+    "df6ec3a9-3e3f-405c-a5ba-af6cfb275f7b": {
       "name": "Negative Prompt",
       "label": "hidden",
       "description": "Unused: Flux 1.S samples at guidance 1.",
@@ -154,112 +164,121 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 11
     },
-    "5f757fa4-d83b-4bd3-aa71-877becc84769": {
+    "a240b93a-3915-4fe5-894d-43dabe856b27": {
       "name": "Download Checkpoint",
       "label": "advanced",
       "description": "Download the checkpoint.",
       "expression": {
         "method": "AnymatixFetcher",
         "args": {
-          "url": "2706b7de-873d-4e57-bf23-191fa0f3b491"
+          "url": "c5f0ea64-24f1-432e-a9f0-0aa6acb6341e"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 12
     },
-    "c8ff25bb-e1c1-4d53-a264-bad7ab5f87c6": {
+    "8c11353e-b45a-4e99-b042-4ac41caf0fdf": {
       "name": "Load Checkpoint",
       "label": "advanced",
       "description": "Load the checkpoint.",
       "expression": {
         "method": "AnymatixCheckpointLoader",
         "args": {
-          "ckpt_name": "5f757fa4-d83b-4bd3-aa71-877becc84769"
+          "ckpt_name": "a240b93a-3915-4fe5-894d-43dabe856b27"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 13
     },
-    "e7e1ae62-db84-4320-91a0-d3f14eb307e8": {
+    "118037b1-80ca-4cf0-8d0a-ef14ffbf7e9c": {
       "name": "Trigger Words",
       "label": "advanced",
       "description": "The words the LoRA adds to the prompt: Replace trigger words when it holds any, else the model's own.",
       "expression": {
         "method": "LoraTriggerWords",
         "args": {
-          "lora": "b7cf79a3-a731-4869-ac94-51113eb7dd48",
-          "replace": "53da7b13-7a60-45e3-be12-6635b5b204dd"
+          "lora": "748ebbb1-09d1-4c45-8adf-9b17a1c1c999",
+          "replace": "0d986c92-f3a2-46fe-aa4d-84c1b2d8dbf2"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 14
     },
-    "5420edd1-6c72-4a93-908b-a87dcd0b96d7": {
+    "9e6878f0-9ac6-420f-adae-e7076ecf12dd": {
       "name": "Prompt with Trigger Words",
       "label": "advanced",
       "description": "The trigger words, then the prompt. The prompt itself is never rewritten.",
       "expression": {
         "method": "TextJoin",
         "args": {
-          "first": "e7e1ae62-db84-4320-91a0-d3f14eb307e8",
-          "second": "58023f02-8776-47e5-ba2f-b5f6e755333b"
+          "first": "118037b1-80ca-4cf0-8d0a-ef14ffbf7e9c",
+          "second": "84618444-8c06-4294-8d6a-9993ac30bc81"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 15
     },
-    "0c377717-7519-48ad-b58a-f8ee2e230a7d": {
+    "570d9744-412c-4064-a484-09235e343fb4": {
       "name": "Selected Prompt",
       "label": "advanced",
       "description": "The prompt, with the LoRA's trigger words or not.",
       "expression": {
         "method": "Selector",
         "args": {
-          "switch": "26c59b83-4d74-460a-bd72-7ee2f2116187",
-          "on_false": "58023f02-8776-47e5-ba2f-b5f6e755333b",
-          "on_true": "5420edd1-6c72-4a93-908b-a87dcd0b96d7"
+          "switch": "388390c9-70c8-4068-8c23-f13c9ad779be",
+          "on_false": "84618444-8c06-4294-8d6a-9993ac30bc81",
+          "on_true": "9e6878f0-9ac6-420f-adae-e7076ecf12dd"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 16
     },
-    "dd49972c-9277-443b-b6c4-c6b8a0243ef9": {
+    "417a8d52-241c-42b5-a363-42aca98f6c24": {
       "name": "Encode Prompt",
       "label": "advanced",
       "description": "Encode the prompt for sampling.",
       "expression": {
         "method": "CLIPTextEncode",
         "args": {
-          "text": "0c377717-7519-48ad-b58a-f8ee2e230a7d",
-          "clip": "7b1ff76b-ee04-4850-bacb-8cc462f9a6b2"
+          "text": "570d9744-412c-4064-a484-09235e343fb4",
+          "clip": "dfd574e1-d7f1-46b2-838d-abe1b670b609"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 17
     },
-    "d26a4453-d04d-47a5-85ee-5dda0211447d": {
+    "a8a21060-8ef5-4fb5-a3a2-3209dd0647b4": {
       "name": "Apply Flux Guidance",
       "label": "advanced",
       "description": "Apply Flux guidance to the prompt.",
       "expression": {
         "method": "FluxGuidance",
         "args": {
-          "conditioning": "dd49972c-9277-443b-b6c4-c6b8a0243ef9",
-          "guidance": "6dea7402-1579-4b49-9e2b-9ad5efbf6695"
+          "conditioning": "417a8d52-241c-42b5-a363-42aca98f6c24",
+          "guidance": "6d46a2e2-dea3-46b9-a7eb-dfc5f05777ec"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 18
     },
-    "a30da65b-5965-4666-aaa9-e0fd7b0deb08": {
+    "2832cdf1-3459-4b67-92fe-644aa4466336": {
       "name": "Encode Negative Prompt",
       "label": "advanced",
       "description": "Encode the negative prompt.",
       "expression": {
         "method": "CLIPTextEncode",
         "args": {
-          "text": "6b56b7bd-1848-4027-b12a-b53557d3b559",
-          "clip": "7b1ff76b-ee04-4850-bacb-8cc462f9a6b2"
+          "text": "df6ec3a9-3e3f-405c-a5ba-af6cfb275f7b",
+          "clip": "dfd574e1-d7f1-46b2-838d-abe1b670b609"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 19
     },
-    "295478c4-39d8-49c3-980e-6da9a54a0335": {
+    "ae1a80fd-6c71-410d-804f-87b59c185829": {
       "name": "Empty Latents",
       "label": "advanced",
       "description": "Create the starting latent image.",
@@ -267,40 +286,42 @@
         "method": "EmptySD3LatentImage",
         "args": {
           "width": {
-            "id": "b30e6666-777c-4c1d-ae9f-256a751dc0bd",
+            "id": "79bdb748-3e5c-4321-bd95-a924e2172d62",
             "slot": "width"
           },
           "height": {
-            "id": "b30e6666-777c-4c1d-ae9f-256a751dc0bd",
+            "id": "79bdb748-3e5c-4321-bd95-a924e2172d62",
             "slot": "height"
           },
-          "batch_size": "d65e9797-0a0a-4ffd-a06b-f7aede126974"
+          "batch_size": "a9100dd4-0bb6-46d7-86f2-b85e2ba1d4cf"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 20
     },
-    "ecfdc0be-7218-4bb7-b24f-322d503168e4": {
+    "82ee91e4-da8e-4e9d-aaaf-fd9958f44e82": {
       "name": "Sample Latents",
       "label": "advanced",
       "description": "Generate the image latents.",
       "expression": {
         "method": "KSampler",
         "args": {
-          "positive": "dd49972c-9277-443b-b6c4-c6b8a0243ef9",
-          "negative": "a30da65b-5965-4666-aaa9-e0fd7b0deb08",
-          "seed": "7c97dbda-7da1-4566-a62b-615924e3e105",
-          "model": "238bbb9f-5117-457c-9bea-4cde4f1f544d",
-          "latent_image": "295478c4-39d8-49c3-980e-6da9a54a0335",
-          "steps": "5fb3b1d9-4c33-43f3-bbf9-dff5a70d0fc0",
-          "cfg": "d61c5021-5db2-4714-8652-716b114bc5be",
-          "sampler_name": "a7b234fe-f88b-43c3-b4cc-761aa885bd33",
-          "scheduler": "0d517a78-9119-445e-8cbd-90e8d3cadf50",
-          "denoise": "14bd4953-d23e-437f-bd63-e807ef839bd2"
+          "positive": "417a8d52-241c-42b5-a363-42aca98f6c24",
+          "negative": "2832cdf1-3459-4b67-92fe-644aa4466336",
+          "seed": "cb31800c-9fe6-4f1e-a96b-507873ce1e4d",
+          "model": "c97225f0-11fe-455b-8f81-31468c14517b",
+          "latent_image": "ae1a80fd-6c71-410d-804f-87b59c185829",
+          "steps": "e2c163b1-8666-4468-976e-df031fa6f9ce",
+          "cfg": "c9a6b614-ede0-4f3a-b8b8-a70145a544ca",
+          "sampler_name": "ca8a5064-1eaa-4fd9-9cd0-15b4fb8ebcdc",
+          "scheduler": "337cd72f-218a-4094-9911-9023feeb3b43",
+          "denoise": "e62cab96-84d2-4108-8910-ea589266ca5e"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 21
     },
-    "8e45390f-3d21-4aff-8018-4ac00ce1bca8": {
+    "af7c3cec-67f5-4c81-a3d1-2b1db72f3ab6": {
       "name": "Image",
       "label": "basic",
       "description": "Generated image.",
@@ -308,16 +329,17 @@
       "expression": {
         "method": "VAEDecode",
         "args": {
-          "samples": "ecfdc0be-7218-4bb7-b24f-322d503168e4",
+          "samples": "82ee91e4-da8e-4e9d-aaaf-fd9958f44e82",
           "vae": {
-            "id": "c8ff25bb-e1c1-4d53-a264-bad7ab5f87c6",
+            "id": "8c11353e-b45a-4e99-b042-4ac41caf0fdf",
             "slot": "vae"
           }
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 22
     },
-    "26c59b83-4d74-460a-bd72-7ee2f2116187": {
+    "388390c9-70c8-4068-8c23-f13c9ad779be": {
       "name": "Use LoRA",
       "label": "config",
       "description": "Apply a LoRA on top of the base model.",
@@ -330,9 +352,10 @@
           "type": "boolean"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 23
     },
-    "b7cf79a3-a731-4869-ac94-51113eb7dd48": {
+    "748ebbb1-09d1-4c45-8adf-9b17a1c1c999": {
       "name": "LoRA URL",
       "label": "basic",
       "description": "LoRA download URL.",
@@ -347,9 +370,10 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 24
     },
-    "ce3ec2fb-5a24-4f34-8cd6-33c20e77b8f3": {
+    "e1f5c4e1-05d3-4f0f-b8f0-2f84687ce785": {
       "name": "LoRA Strength",
       "label": "config",
       "description": "How strongly the LoRA is applied.",
@@ -359,9 +383,10 @@
           "type": "strength"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 25
     },
-    "53da7b13-7a60-45e3-be12-6635b5b204dd": {
+    "0d986c92-f3a2-46fe-aa4d-84c1b2d8dbf2": {
       "name": "Replace trigger words",
       "label": "config",
       "description": "Leave empty to use the model's own trigger words.",
@@ -371,9 +396,10 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 26
     },
-    "7f2d4737-4cdd-4d62-903e-ede9286d90ae": {
+    "006abbb5-e7be-4b92-a7e5-b9bbff6bbd1a": {
       "name": "Fetch LoRA",
       "label": "advanced",
       "description": "Download the LoRA.",
@@ -381,12 +407,13 @@
       "expression": {
         "method": "AnymatixFetcher",
         "args": {
-          "url": "b7cf79a3-a731-4869-ac94-51113eb7dd48"
+          "url": "748ebbb1-09d1-4c45-8adf-9b17a1c1c999"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 27
     },
-    "51957daa-c101-43e6-b654-64cc27709b38": {
+    "15be56ea-d3dd-4ef9-b5f7-0fa827620608": {
       "name": "Apply LoRA",
       "label": "advanced",
       "description": "Apply the LoRA to the model and text encoder.",
@@ -395,21 +422,22 @@
         "method": "AnymatixLoraLoader",
         "args": {
           "model": {
-            "id": "c8ff25bb-e1c1-4d53-a264-bad7ab5f87c6",
+            "id": "8c11353e-b45a-4e99-b042-4ac41caf0fdf",
             "slot": "model"
           },
           "clip": {
-            "id": "c8ff25bb-e1c1-4d53-a264-bad7ab5f87c6",
+            "id": "8c11353e-b45a-4e99-b042-4ac41caf0fdf",
             "slot": "clip"
           },
-          "lora_name": "7f2d4737-4cdd-4d62-903e-ede9286d90ae",
-          "strength_model": "ce3ec2fb-5a24-4f34-8cd6-33c20e77b8f3",
-          "strength_clip": "ce3ec2fb-5a24-4f34-8cd6-33c20e77b8f3"
+          "lora_name": "006abbb5-e7be-4b92-a7e5-b9bbff6bbd1a",
+          "strength_model": "e1f5c4e1-05d3-4f0f-b8f0-2f84687ce785",
+          "strength_clip": "e1f5c4e1-05d3-4f0f-b8f0-2f84687ce785"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 28
     },
-    "238bbb9f-5117-457c-9bea-4cde4f1f544d": {
+    "c97225f0-11fe-455b-8f81-31468c14517b": {
       "name": "Selected Model",
       "label": "advanced",
       "description": "The model, with the LoRA applied or not.",
@@ -417,20 +445,21 @@
       "expression": {
         "method": "Selector",
         "args": {
-          "switch": "26c59b83-4d74-460a-bd72-7ee2f2116187",
+          "switch": "388390c9-70c8-4068-8c23-f13c9ad779be",
           "on_false": {
-            "id": "c8ff25bb-e1c1-4d53-a264-bad7ab5f87c6",
+            "id": "8c11353e-b45a-4e99-b042-4ac41caf0fdf",
             "slot": "model"
           },
           "on_true": {
-            "id": "51957daa-c101-43e6-b654-64cc27709b38",
+            "id": "15be56ea-d3dd-4ef9-b5f7-0fa827620608",
             "slot": "model"
           }
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 29
     },
-    "7b1ff76b-ee04-4850-bacb-8cc462f9a6b2": {
+    "dfd574e1-d7f1-46b2-838d-abe1b670b609": {
       "name": "Selected Text Encoder",
       "label": "advanced",
       "description": "The text encoder, with the LoRA applied or not.",
@@ -438,20 +467,21 @@
       "expression": {
         "method": "Selector",
         "args": {
-          "switch": "26c59b83-4d74-460a-bd72-7ee2f2116187",
+          "switch": "388390c9-70c8-4068-8c23-f13c9ad779be",
           "on_false": {
-            "id": "c8ff25bb-e1c1-4d53-a264-bad7ab5f87c6",
+            "id": "8c11353e-b45a-4e99-b042-4ac41caf0fdf",
             "slot": "clip"
           },
           "on_true": {
-            "id": "51957daa-c101-43e6-b654-64cc27709b38",
+            "id": "15be56ea-d3dd-4ef9-b5f7-0fa827620608",
             "slot": "clip"
           }
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 30
     },
-    "14bd4953-d23e-437f-bd63-e807ef839bd2": {
+    "e62cab96-84d2-4108-8910-ea589266ca5e": {
       "name": "Denoise",
       "label": "advanced",
       "description": "How strongly to redraw the latent.",
@@ -462,9 +492,10 @@
           "type": "strength"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 31
     },
-    "880790a8-69d4-47df-b476-1a1876a9764f": {
+    "3b296de9-6ca4-4287-92d2-e4a0e6da0c62": {
       "name": "Image",
       "description": "Generated image.",
       "tags": [
@@ -473,13 +504,14 @@
       "expression": {
         "method": "ViewImage",
         "args": {
-          "image": "8e45390f-3d21-4aff-8018-4ac00ce1bca8"
+          "image": "af7c3cec-67f5-4c81-a3d1-2b1db72f3ab6"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 32
     }
   },
-  "name": "Lake house knit",
+  "name": "Windy dune",
   "tags": [
     "speed:4",
     "quality:3",
@@ -490,7 +522,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795900049674,
+  "mtime": 1795950057570,
   "external": true,
-  "sortMtime": 1795900043173
+  "sortMtime": 1795949021322
 }

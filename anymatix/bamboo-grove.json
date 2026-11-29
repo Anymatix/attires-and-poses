@@ -10,7 +10,8 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 1
     },
     "203cf427-052e-4f78-b54c-68a2ec34557f": {
       "name": "Resolution",
@@ -42,7 +43,8 @@
           }
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 2
     },
     "5ca526d6-05f9-4010-bf13-6254aeef69a3": {
       "name": "Negative Prompt",
@@ -54,7 +56,8 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 3
     },
     "103ae822-8df1-47b2-9bad-6086189c8c66": {
       "name": "Seed",
@@ -62,11 +65,12 @@
       "description": "Controls random variation.",
       "expression": {
         "value": {
-          "immediate": "733114857276099",
+          "immediate": "602842576",
           "type": "seed"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 4
     },
     "834444db-9589-4112-befb-99bdceccbe53": {
       "name": "Steps",
@@ -78,7 +82,8 @@
           "type": "count"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 5
     },
     "7de40905-b8c3-499c-a582-b26ed959cd60": {
       "name": "Guidance",
@@ -90,7 +95,8 @@
           "type": "cfg"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 6
     },
     "5650d353-f1cd-440f-8992-9dafa67441af": {
       "name": "Use LoRA",
@@ -105,7 +111,8 @@
           "type": "boolean"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 7
     },
     "dbccd40d-0daa-4609-b89b-8be3aa03eb92": {
       "name": "LoRA URL",
@@ -122,7 +129,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 8
     },
     "fa6b5f61-9fbf-49a2-a809-ae72db735e01": {
       "name": "LoRA Strength",
@@ -134,7 +142,8 @@
           "type": "strength"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 9
     },
     "2714e784-7669-47c3-b5c8-d5347ffb7887": {
       "name": "Replace trigger words",
@@ -146,7 +155,8 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 10
     },
     "5f046128-3ea7-4635-9e9d-4621c33b80ac": {
       "name": "Encoder Resolution",
@@ -161,7 +171,8 @@
           "type": "count"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 11
     },
     "babd87ea-d9f1-400f-9cfb-29e2f6d63f2a": {
       "name": "Model",
@@ -179,7 +190,8 @@
           "type": "url/diffusion_model"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 12
     },
     "58bfdc32-ac51-455c-bedf-116c54e73c24": {
       "name": "CLIP URL",
@@ -194,7 +206,8 @@
           "type": "url/text_encoders"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 13
     },
     "1c1e29db-0336-41e7-b912-927870871072": {
       "name": "CLIP Type",
@@ -205,7 +218,8 @@
           "type": "cliptype"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 14
     },
     "e6a3d806-e3eb-4082-a2c9-32a6e1c8c469": {
       "name": "VAE URL",
@@ -220,7 +234,8 @@
           "type": "url/vae"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 15
     },
     "2cdaca7b-2be1-4876-a79d-26c33eeca5d3": {
       "name": "Denoise",
@@ -231,7 +246,8 @@
           "type": "strength"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 16
     },
     "c41c1e09-731a-41e3-b2cb-5b0a22f493b5": {
       "name": "Qwen Image 2.1",
@@ -266,7 +282,8 @@
           "denoise": "2cdaca7b-2be1-4876-a79d-26c33eeca5d3"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 17
     },
     "7d8f42a7-10be-41d6-9264-0563f6e7fc31": {
       "name": "LoRA: Look Development Pack",
@@ -283,7 +300,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 18
     }
   },
   "name": "Bamboo grove",
@@ -297,7 +315,7 @@
   "subtitle": "Qwen Image 2.1",
   "default": false,
   "collapsed": true,
-  "mtime": 1795855868440,
+  "mtime": 1795948958203,
   "external": true,
   "sortMtime": 1795855307291
 }
