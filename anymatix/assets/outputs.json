@@ -62,34 +62,6 @@
       "type": "image"
     }
   ],
-  "anymatix/ivory-suit.json": [
-    {
-      "item": "09aa6d8f-6565-4b6a-b7d0-e1eb5bcc7b6c",
-      "hash": "20b73ed6f81393958a038cc4db61314a513e55ba2e73c640228efee8ceba6b55",
-      "type": "image"
-    }
-  ],
-  "anymatix/lake-house-knit.json": [
-    {
-      "item": "880790a8-69d4-47df-b476-1a1876a9764f",
-      "hash": "c1a098ce42db0769fdbde54528e207d165cad7bf3c4407ec11acfc3b1b418915",
-      "type": "image"
-    }
-  ],
-  "anymatix/leather-at-night.json": [
-    {
-      "item": "01710992-bf9d-4223-8f17-bc5832f26b04",
-      "hash": "a78846f6fbf3c4f1e43a4d556c42c6d69e69cb7630204258c6c3129ad5385201",
-      "type": "image"
-    }
-  ],
-  "anymatix/linen-at-sunset.json": [
-    {
-      "item": "891dea05-f062-4023-9bf8-a2a01cc58d71",
-      "hash": "163cd497e5fb6ac8ab73c1345964c707c063ec5ee1253d0032b50fed901c706f",
-      "type": "image"
-    }
-  ],
   "anymatix/mid-air.json": [
     {
       "item": "70818e93-d865-4661-9513-018a955508a1",
@@ -143,27 +115,6 @@
     {
       "item": "7b224a3e-0a2e-4d21-ac55-f4b658e0eb26",
       "hash": "ce589f582577c7f0da82bf71ba3757bdb194e54b49ce7cf6db5ad1a3ebf14e20",
-      "type": "image"
-    }
-  ],
-  "anymatix/thrift-find.json": [
-    {
-      "item": "8e9d5666-a595-4316-a805-63169679302e",
-      "hash": "bd700779a84243eb785447a121076ba9bd10e2bf5c16334d117bd9bda8f5dbcd",
-      "type": "image"
-    }
-  ],
-  "anymatix/trench-in-the-rain.json": [
-    {
-      "item": "efaa20b8-b7b4-408d-969b-2ea57e41fead",
-      "hash": "d2cb4c2d844346ee926fbdcaa8ed66cafb31b12c4488d758db905db4a35976f3",
-      "type": "image"
-    }
-  ],
-  "anymatix/tuxedo-dress.json": [
-    {
-      "item": "c003a98e-4a9b-4af2-a445-aa26b3f7bb73",
-      "hash": "bd34cfdcd3b2dad723e4a0ef3d9d5b97746075fd0c9f1b6dddc1f9c4615e5763",
       "type": "image"
     }
   ],
