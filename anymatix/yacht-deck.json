@@ -125,7 +125,7 @@
       "description": "Describe the image to create.",
       "expression": {
         "value": {
-          "immediate": "A young woman model in a high-cut black swimsuit and oversized sunglasses posing on a yacht deck, one hand in her hair, glossy summer fashion editorial, full length.",
+          "immediate": "A woman model in a high-cut black swimsuit and oversized sunglasses posing on a yacht deck, one hand in her hair, glossy summer fashion editorial, full length.",
           "type": "text"
         }
       },
@@ -556,7 +556,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795950026965,
+  "mtime": 1795979537862,
   "external": true,
   "sortMtime": 1795948999348
 }

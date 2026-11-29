@@ -6,11 +6,12 @@
       "description": "What to make. Put the exact words to write in quotes, and say where they go.",
       "expression": {
         "value": {
-          "immediate": "A handsome young man model with dark curly hair in an unbuttoned white linen shirt on a Greek island terrace, white walls and blue sea behind him, warm light, three-quarter length.",
+          "immediate": "A handsome man with dark curly hair in an unbuttoned white linen shirt on a Greek island terrace, white walls and blue sea behind him, warm light, three-quarter length.",
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 1
     },
     "be956f7b-b21e-4b0b-8ef0-170940874c82": {
       "name": "Resolution",
@@ -42,7 +43,8 @@
           }
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 2
     },
     "630aa2b0-4d64-456f-b264-573b18e94b2b": {
       "name": "Negative Prompt",
@@ -54,7 +56,8 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 3
     },
     "31cf5541-21e9-4159-ae4b-14bf4cd8d3e0": {
       "name": "Seed",
@@ -66,7 +69,8 @@
           "type": "seed"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 4
     },
     "59ec67c0-e526-4e06-9f6b-cab31749fa58": {
       "name": "Steps",
@@ -78,7 +82,8 @@
           "type": "count"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 5
     },
     "7c267cb0-bb2c-4b3b-b109-2fa4eb2a7b5b": {
       "name": "Guidance",
@@ -90,7 +95,8 @@
           "type": "cfg"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 6
     },
     "95cd44c2-70d5-47b5-9678-955a3e2f4592": {
       "name": "Use LoRA",
@@ -105,7 +111,8 @@
           "type": "boolean"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 7
     },
     "2c5ebfed-4f9e-4c8f-81ea-3ae1bbe5f0fd": {
       "name": "LoRA URL",
@@ -122,7 +129,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 8
     },
     "27666975-1eb9-46b8-a392-bc4894e88d59": {
       "name": "LoRA Strength",
@@ -134,7 +142,8 @@
           "type": "strength"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 9
     },
     "bf0cdc25-0a33-46a7-9b1e-0731ebfd71ad": {
       "name": "Replace trigger words",
@@ -146,7 +155,8 @@
           "type": "text"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 10
     },
     "1bf6563d-dcae-499c-abed-68660253ea66": {
       "name": "Encoder Resolution",
@@ -161,7 +171,8 @@
           "type": "count"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 11
     },
     "65f0a36c-3b88-4ff3-bc28-64bbedb74f7e": {
       "name": "Model",
@@ -179,7 +190,8 @@
           "type": "url/diffusion_model"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 12
     },
     "76c4a3fe-94c2-43d5-9f8c-29a4354bacfb": {
       "name": "CLIP URL",
@@ -194,7 +206,8 @@
           "type": "url/text_encoders"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 13
     },
     "bb8139a3-a8a8-4c2b-9c9d-bebef9fbc08a": {
       "name": "CLIP Type",
@@ -205,7 +218,8 @@
           "type": "cliptype"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 14
     },
     "9bba954a-970f-4c60-8f3f-52ca2c04da2f": {
       "name": "VAE URL",
@@ -220,7 +234,8 @@
           "type": "url/vae"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 15
     },
     "b84eb6a6-6ac1-4c37-8d6a-47e9652b0c71": {
       "name": "Denoise",
@@ -231,7 +246,8 @@
           "type": "strength"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 16
     },
     "3ea9b568-9304-44f4-a11b-c761ea051439": {
       "name": "Qwen Image 2.1",
@@ -266,7 +282,8 @@
           "denoise": "b84eb6a6-6ac1-4c37-8d6a-47e9652b0c71"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 17
     },
     "6031709a-57b9-4367-a5a2-59b20f7722cb": {
       "name": "LoRA: Look Development Pack",
@@ -283,7 +300,8 @@
           "type": "url/lora"
         }
       },
-      "folded": true
+      "folded": true,
+      "sortMtime": 18
     }
   },
   "name": "Island terrace",
@@ -297,7 +315,7 @@
   "subtitle": "Qwen Image 2.1",
   "default": false,
   "collapsed": true,
-  "mtime": 1795950227617,
+  "mtime": 1795979520837,
   "external": true,
   "sortMtime": 1795948988068
 }

@@ -5,7 +5,7 @@
       "label": "basic",
       "expression": {
         "value": {
-          "immediate": "An amateur photo of a handsome young man in swim shorts jumping into a pool with his knees tucked, a big splash, friends laughing at the edge, bright summer day.",
+          "immediate": "An amateur photo of a handsome man in swim shorts jumping into a pool with his knees tucked, a big splash, friends laughing at the edge, bright summer day.",
           "type": "text"
         }
       },
@@ -254,7 +254,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795950343791,
+  "mtime": 1795979502128,
   "external": true,
   "sortMtime": 1795948976890
 }

@@ -125,7 +125,7 @@
       "description": "Describe the image to create.",
       "expression": {
         "value": {
-          "immediate": "A young woman model in a flowing emerald silk evening gown standing on a marble staircase, the skirt falling naturally to the steps, one hand on the banister, dramatic warm light, luxury editorial photograph, full length.",
+          "immediate": "A woman model in a flowing emerald silk evening gown standing on a marble staircase, the skirt falling naturally to the steps, one hand on the banister, dramatic warm light, luxury editorial photograph, full length.",
           "type": "text"
         }
       },
@@ -556,7 +556,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795948970899,
+  "mtime": 1795979433427,
   "external": true,
   "sortMtime": 1795849331897
 }

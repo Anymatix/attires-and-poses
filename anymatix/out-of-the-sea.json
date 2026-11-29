@@ -125,7 +125,7 @@
       "description": "Describe the image to create.",
       "expression": {
         "value": {
-          "immediate": "A handsome young man model, shirtless with an athletic build, in white linen trousers walking out of the sea at sunrise, wet skin catching the light, fashion editorial, full length.",
+          "immediate": "A handsome man, shirtless with an athletic build, in white linen trousers walking out of the sea at sunrise, wet skin catching the light, fashion editorial, full length.",
           "type": "text"
         }
       },
@@ -556,7 +556,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795948976032,
+  "mtime": 1795979457218,
   "external": true,
   "sortMtime": 1795948958934
 }

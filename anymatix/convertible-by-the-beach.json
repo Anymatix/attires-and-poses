@@ -141,7 +141,7 @@
       "description": "Describe the image to create.",
       "expression": {
         "value": {
-          "immediate": "A handsome young man model with tousled hair in an open Hawaiian shirt and swim shorts leaning on a vintage convertible by the beach, tanned skin, relaxed grin, full length.",
+          "immediate": "A handsome man with tousled hair in an open Hawaiian shirt and swim shorts leaning on a vintage convertible by the beach, tanned skin, relaxed grin, full length.",
           "type": "text"
         }
       },
@@ -825,7 +825,7 @@
   "mainTag": "library",
   "default": false,
   "collapsed": true,
-  "mtime": 1795950203308,
+  "mtime": 1795979484996,
   "external": true,
   "sortMtime": 1795948969866
 }
